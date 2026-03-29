@@ -1,4 +1,5 @@
 import React from 'react';
+import Seo from '../components/Seo';
 import { Link, useParams } from 'react-router-dom';
 
 export default function BlogPost() {
@@ -20,6 +21,7 @@ export default function BlogPost() {
 
   return (
     <div className="bg-surface min-h-screen">
+      <Seo title={`${post.title} | txtpls Insights`} description={`Read about ${post.title} on the txtpls Insight Hub.`} type="article" />
       {/* Article Header */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-12">
         <div className="max-w-3xl mx-auto text-center">

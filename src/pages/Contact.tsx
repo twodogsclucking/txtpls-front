@@ -1,9 +1,10 @@
-import React from 'react';
 import { motion } from 'motion/react';
+import Seo from '../components/Seo';
 
 export default function Contact() {
   return (
     <div className="pt-32 pb-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-screen">
+      <Seo title="Contact Us | txtpls" description="Get in touch with the txtpls team to modernize your guest communication." />
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}

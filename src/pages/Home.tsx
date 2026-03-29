@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
+import Seo from '../components/Seo';
 
 export default function Home() {
   const fadeIn = {
@@ -12,9 +13,14 @@ export default function Home() {
 
   return (
     <div className="flex flex-col min-h-screen bg-surface">
+      <Seo />
       {/* Section 1: Hero Section */}
       <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center relative overflow-hidden">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl -z-10"></div>
+        <motion.div 
+          animate={{ rotate: 360, scale: [1, 1.05, 1] }}
+          transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
+          className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl -z-10"
+        ></motion.div>
         
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
@@ -65,7 +71,11 @@ export default function Home() {
           className="mt-20 relative max-w-5xl mx-auto"
         >
           <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent z-10"></div>
-          <div className="bg-white rounded-t-[3rem] shadow-2xl border border-text-main/5 p-4 md:p-8 overflow-hidden relative">
+          <motion.div 
+            whileHover={{ y: -5, boxShadow: "0 30px 60px -15px rgba(0, 0, 0, 0.1)" }}
+            transition={{ duration: 0.4 }}
+            className="bg-white rounded-t-[3rem] shadow-2xl border border-text-main/5 p-4 md:p-8 overflow-hidden relative"
+          >
             <div className="flex gap-4 items-center mb-6 border-b border-text-main/5 pb-4">
               <div className="flex gap-2">
                 <div className="w-3 h-3 rounded-full bg-[#E67E5F]/40"></div>
@@ -123,7 +133,7 @@ export default function Home() {
                 </ul>
               </div>
             </div>
-          </div>
+          </motion.div>
         </motion.div>
       </section>
 

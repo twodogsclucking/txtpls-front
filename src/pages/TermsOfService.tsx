@@ -1,4 +1,5 @@
 import React from 'react';
+import Seo from '../components/Seo';
 import { motion } from 'motion/react';
 
 export default function TermsOfService() {
@@ -10,6 +11,7 @@ export default function TermsOfService() {
 
   return (
     <div className="bg-surface min-h-screen pt-32 pb-24">
+      <Seo title="Terms of Service | txtpls" />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div {...fadeIn} className="mb-16 text-center">
           <h1 className="text-4xl md:text-6xl font-display font-bold text-text-main mb-6">Terms of Service</h1>

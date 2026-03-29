@@ -1,4 +1,5 @@
 import React from 'react';
+import Seo from '../components/Seo';
 import { Link } from 'react-router-dom';
 
 export default function BlogList() {
@@ -44,6 +45,7 @@ export default function BlogList() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 bg-surface">
+      <Seo title="Insight Hub | txtpls Blog" description="Discover how modern venues are bridging the gap between digital convenience and human hospitality." />
       {/* Header */}
       <div className="text-center max-w-3xl mx-auto mb-16 pt-12">
         <h1 className="text-4xl md:text-6xl font-display font-bold mb-6 text-text-main">Hospitality Insights & Future Trends.</h1>
